@@ -12,6 +12,9 @@ The Anopheles gambiae SG6 is an anopheline-specific salivary protein which helps
 ### Statement of the problem
 There have been various vector control strategies which have been applied in the past years that are used to evaluate at individual level and also at population level the exposure levels to Anopheles vector bites. They include using treated mosquito nets, indoor residual spraying of insecticides and also use of curtains. However, these current methods can give inaccurate estimations of the human-mosquito contact since it leaves out crucial factors to consider like season of the year, air conditioning and also well closed windows. Therefore, WHO has emphasized the need of new indicators and methods to evaluate levels of exposure to the vector bites which is important step in trying to solve the malaria burden in Africa. Recent studies have focused on using salivary gland antigens of the female Anopheles mosquito and have shown that the salivary antigens can be a very reliable biomarker tool in knowing exposure levels of mosquito bites hence scientists are trying to isolate the salivary gland antigens and express them in the laboratory setting. So far only salivary gland antigen called SG6 has been proven to be an effective biomarker tool hence it leaves more work on trying to express other hypothetical salivary gland antigens which can also be used as biomarkers to infectious bites.
 
+### malaria parasite
+![Photo of  a mosquito](https://media.istockphoto.com/photos/aedes-aegypti-mosquito-close-up-a-mosquito-sucking-human-vectorborne-picture-id954021626?s=612x612)
+
 ### Study design and site
 Case study design will be used on this project. The study would be carried out at KEMRI Wellcome Trust-Kilifi.
 
