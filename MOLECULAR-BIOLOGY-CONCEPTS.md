@@ -25,4 +25,15 @@ DNA consists of two parallel chains twisted to form a double helix. The 2 DNA ch
 /3.4 nm.
 
 DNA DS molecule is like a twisted ladder with phosphate group as the steps. Links appear as bases sticking inwards towards each other. There is a Special relationship that links A with T, and G with C. T and C are pyrimidine bases with single hexagonal rings. A and G are purines with double hexagonal rings. The Rings in DNA can only be formed by linking a purine and a pyrimidine. 
+
 ![NIRTOGENOUS BASES](https://media.istockphoto.com/photos/biologist-shows-the-molecular-structure-of-nitrogenous-bases-picture-id147970811?s=612x612)
+
+# 1.3 DIFFERENCES BETWEEN DNA AND RNA
+* DNA is double stranded while RNA is single stranded
+* DNA has thymine nitrogenous base while RNA has uracil
+* RNA has an -OH in the 3rd carbon sugar while DNA lacks an O molecule in its 3rd carbon sugar
+* DNA is very stable and is denatured at very high temperatures but RNA is very unstable
+* DNA is destroyed by DNAses while RNA is denatured by RNAses
+* DNA is confined in the nucleus while RNA is found mainly in the cytoplasm
+
+
