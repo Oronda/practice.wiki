@@ -27,6 +27,7 @@ DNA consists of two parallel chains twisted to form a double helix. The 2 DNA ch
 DNA DS molecule is like a twisted ladder with phosphate group as the steps. Links appear as bases sticking inwards towards each other. There is a Special relationship that links A with T, and G with C. T and C are pyrimidine bases with single hexagonal rings. A and G are purines with double hexagonal rings. The Rings in DNA can only be formed by linking a purine and a pyrimidine. 
 
 ![NIRTOGENOUS BASES](https://media.istockphoto.com/photos/biologist-shows-the-molecular-structure-of-nitrogenous-bases-picture-id147970811?s=612x612)
+![DNA helix](https://cdn-acgla.nitrocdn.com/bvIhcJyiWKFqlMsfAAXRLitDZjWdRlLX/assets/static/optimized/rev-5131b73/wp-content/uploads/2020/05/DNA_double_helix_structure_-2048x2048.jpg)
 
 # 1.3 DIFFERENCES BETWEEN DNA AND RNA
 * DNA is double stranded while RNA is single stranded
